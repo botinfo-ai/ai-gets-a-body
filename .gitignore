@@ -1,0 +1,7 @@
+h2x_stand/unitree_h2x_*/
+h2x_stand/my_results.json
+__pycache__/
+go2/unitree_go2_*/
+go2/my_results.json
+h2x_stand/my_torque_ladder.json
+h2x_stand/my_pd_rate_check.json

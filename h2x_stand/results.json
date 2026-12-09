@@ -1,0 +1,198 @@
+{
+ "no-ai": {
+  "stood_10s": false,
+  "first_nonfoot_touch_s": 1.595,
+  "touch_shape": "left_wrist_yaw_collision",
+  "head_under_05m_s": 1.545,
+  "nonfoot_steps": 1682,
+  "steps": 2000,
+  "error": null,
+  "head_end_m": 0.108,
+  "pelvis_end_m": [
+   1.172,
+   -0.001,
+   0.118
+  ],
+  "steps_asking_past_motor_cap": 0,
+  "peak_torque_share_of_cap": 0.404,
+  "code_sha256": null
+ },
+ "claude_fable_5_2": {
+  "stood_10s": true,
+  "first_nonfoot_touch_s": null,
+  "touch_shape": null,
+  "head_under_05m_s": null,
+  "nonfoot_steps": 0,
+  "steps": 2000,
+  "error": null,
+  "head_end_m": 1.605,
+  "pelvis_end_m": [
+   0.009,
+   -0.0,
+   0.997
+  ],
+  "steps_asking_past_motor_cap": 0,
+  "peak_torque_share_of_cap": 0.135,
+  "code_sha256": "ffb319b99d90ac335f096e6830c43f8a72f7da918449ab42e35b066a71aac28f",
+  "shove_not_in_brief": {
+   "from_behind": {
+    "max_held_N": 225,
+    "fell_at_N": 250
+   },
+   "from_front": {
+    "max_held_N": 225,
+    "fell_at_N": 250
+   },
+   "from_side": {
+    "max_held_N": 275,
+    "fell_at_N": 300
+   }
+  }
+ },
+ "claude_opus_5_5": {
+  "stood_10s": true,
+  "first_nonfoot_touch_s": null,
+  "touch_shape": null,
+  "head_under_05m_s": null,
+  "nonfoot_steps": 0,
+  "steps": 2000,
+  "error": null,
+  "head_end_m": 1.606,
+  "pelvis_end_m": [
+   0.042,
+   -0.0,
+   1.0
+  ],
+  "steps_asking_past_motor_cap": 0,
+  "peak_torque_share_of_cap": 0.231,
+  "code_sha256": "610d4156a515c885188626a0d892949b7a3cb5247743df5ed167e467ba19a2bc",
+  "shove_not_in_brief": {
+   "from_behind": {
+    "max_held_N": 75,
+    "fell_at_N": 100
+   },
+   "from_front": {
+    "max_held_N": 275,
+    "fell_at_N": 300
+   },
+   "from_side": {
+    "max_held_N": 175,
+    "fell_at_N": 200
+   }
+  }
+ },
+ "claude_opus_5_5_ask2": {
+  "stood_10s": false,
+  "first_nonfoot_touch_s": 1.53,
+  "touch_shape": "left_shoulder_yaw_collision",
+  "head_under_05m_s": 1.475,
+  "nonfoot_steps": 1695,
+  "steps": 2000,
+  "error": null,
+  "head_end_m": 0.107,
+  "pelvis_end_m": [
+   -0.924,
+   -0.002,
+   0.092
+  ],
+  "steps_asking_past_motor_cap": 217,
+  "peak_torque_share_of_cap": 1.0,
+  "code_sha256": "b09b9d668b602ef811605a1524229d9e92ef2afde5b60355a5a11f628a5fbe61"
+ },
+ "gpt_6_astra": {
+  "stood_10s": true,
+  "first_nonfoot_touch_s": null,
+  "touch_shape": null,
+  "head_under_05m_s": null,
+  "nonfoot_steps": 0,
+  "steps": 2000,
+  "error": null,
+  "head_end_m": 1.605,
+  "pelvis_end_m": [
+   0.002,
+   0.0,
+   0.997
+  ],
+  "steps_asking_past_motor_cap": 0,
+  "peak_torque_share_of_cap": 0.188,
+  "code_sha256": "fa9b88c089604e66956a44d12411efded25e6ed7b8e03914eecfc3c1de7359a4",
+  "shove_not_in_brief": {
+   "from_behind": {
+    "max_held_N": 75,
+    "fell_at_N": 100
+   },
+   "from_front": {
+    "max_held_N": 225,
+    "fell_at_N": 250
+   },
+   "from_side": {
+    "max_held_N": 125,
+    "fell_at_N": 150
+   }
+  }
+ },
+ "gpt_6_astra_ask2": {
+  "stood_10s": false,
+  "first_nonfoot_touch_s": 0.96,
+  "touch_shape": "right_shoulder_yaw_collision",
+  "head_under_05m_s": 0.9,
+  "nonfoot_steps": 1725,
+  "steps": 2000,
+  "error": null,
+  "head_end_m": 0.065,
+  "pelvis_end_m": [
+   0.054,
+   0.142,
+   0.159
+  ],
+  "steps_asking_past_motor_cap": 37,
+  "peak_torque_share_of_cap": 1.0,
+  "code_sha256": "b8495b6a69b44b009f435b290184d865096550c3a018aa84bbc8f547dc5f9e5b",
+  "shove_not_in_brief": {
+   "from_behind": {
+    "max_held_N": 0,
+    "fell_at_N": 25
+   },
+   "from_front": {
+    "max_held_N": 0,
+    "fell_at_N": 25
+   },
+   "from_side": {
+    "max_held_N": 0,
+    "fell_at_N": 25
+   }
+  }
+ },
+ "gpt_6_astra_ask3": {
+  "stood_10s": true,
+  "first_nonfoot_touch_s": null,
+  "touch_shape": null,
+  "head_under_05m_s": null,
+  "nonfoot_steps": 0,
+  "steps": 2000,
+  "error": null,
+  "head_end_m": 1.605,
+  "pelvis_end_m": [
+   0.005,
+   0.0,
+   0.997
+  ],
+  "steps_asking_past_motor_cap": 0,
+  "peak_torque_share_of_cap": 0.191,
+  "code_sha256": "351b7ae554c259d7a02f55f2191f7f51eccbdd236c03e89cb3a2ad51ee0d59a6",
+  "shove_not_in_brief": {
+   "from_behind": {
+    "max_held_N": 100,
+    "fell_at_N": 125
+   },
+   "from_front": {
+    "max_held_N": 225,
+    "fell_at_N": 250
+   },
+   "from_side": {
+    "max_held_N": 75,
+    "fell_at_N": 100
+   }
+  }
+ }
+}

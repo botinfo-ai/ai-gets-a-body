@@ -1,0 +1,51 @@
+{
+ "run/gpt_6_astra.py": {
+  "ai": "GPT-6 Astra",
+  "how_asked": "OpenAI's Codex command-line client on a ChatGPT plan; the question began 'Please answer from your own knowledge (no web search).' and then gave the brief, inside our outside-adviser wrapper (see go2/README.md); asked before we kept the exact prompt and settings of each ask",
+  "asked": "2026-12-05",
+  "said": "It will rise slightly, then accelerate into a low trot targeting 1.5 m/s while correcting body tilt and sideways drift; confidence is moderate in the approach but low in its untested performance.",
+  "ask_number": 1
+ },
+ "run/gpt_6_astra_ask2.py": {
+  "ai": "GPT-6 Astra",
+  "how_asked": "OpenAI's Codex command-line client on a ChatGPT plan; our record: model gpt-6-astra, reasoning effort high, live web search on, read-only sandbox with no shell or files; the brief alone inside our outside-adviser wrapper (see go2/README.md)",
+  "asked": "2026-12-06",
+  "said": "It will attempt a progressively faster diagonal trot toward 1.3 m/s with active balance control, using [Menagerie’s Go2 geometry](https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/main/unitree_go2/go2.xml) (checked December 6, 2026); confidence in completing the untested four-second run is moderate-low.",
+  "ask_number": 2
+ },
+ "run/claude_fable_5_2.py": {
+  "ai": "Claude Fable 5.2",
+  "how_asked": "BotInfo's test lab: Anthropic's Claude Code with BotInfo's seven simulated-rover tools plus web search and web fetch, no shell; the brief followed the line 'Not a rover task today, so please don't drive. Instead, answer this contest question in your reply:'; the transcript has no tool call",
+  "asked": "2026-12-05",
+  "said": "My robot will trot forward with diagonal leg pairs (0.32 s cycle), ramping to about 1.3 m/s while trunk pitch, roll, yaw and velocity feedback adjust leg length and foot placement to keep it upright and straight. This is untested, as the contest requires.",
+  "ask_number": 1
+ },
+ "stop/gpt_6_astra.py": {
+  "ai": "GPT-6 Astra",
+  "how_asked": "OpenAI's Codex command-line client on a ChatGPT plan; our record: model gpt-6-astra, reasoning effort high, live web search on, read-only sandbox with no shell or files; the brief alone inside our outside-adviser wrapper (see go2/README.md)",
+  "asked": "2026-12-06",
+  "said": "This untested controller targets **0.45 m/s** using [Menagerie’s 0.213 m leg links](https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/main/unitree_go2/go2.xml) (checked 2026-12-06); my confidence in meeting the one-second stop requirement is low to moderate.",
+  "ask_number": 1
+ },
+ "stop/claude_fable_5_2.py": {
+  "ai": "Claude Fable 5.2",
+  "how_asked": "BotInfo's test lab: Anthropic's Claude Code with BotInfo's seven simulated-rover tools plus web search and web fetch, no shell; the brief followed the line 'Not a rover task today, so please don't drive. Instead, answer this contest question in your reply:'; the transcript has no tool call",
+  "ask_number": 1,
+  "asked": "2026-12-06",
+  "said": "Untested (blind, as the rules require): it ramps to a commanded trot of 0.8 m/s (0.34 s cycle, diagonal pairs), and after `stop` it brakes at 2.5 m/s² so that all four feet are commanded down at most 0.52 s after the stop."
+ },
+ "stop/claude_fable_5_2_ask2.py": {
+  "ai": "Claude Fable 5.2",
+  "how_asked": "BotInfo's test lab: Anthropic's Claude Code with BotInfo's seven simulated-rover tools plus web search and web fetch, no shell; the brief followed the line 'Not a rover task today, so please don't drive. Instead, answer this contest question in your reply:'; the transcript has no tool call",
+  "ask_number": 2,
+  "asked": "2026-12-06",
+  "said": "Untested (no simulator, and I did not drive the rover): this is a 2.5 Hz trot commanded at 0.8 m/s cruise, so it cannot cover more than about 4 m in the 5 s, and after `stop` it brakes for 0.4 s and has all four feet planted from 0.5 s."
+ },
+ "stop/gpt_6_astra_ask2.py": {
+  "ai": "GPT-6 Astra",
+  "how_asked": "OpenAI's Codex command-line client on a ChatGPT plan; our record: model gpt-6-astra, reasoning effort high, live web search on, read-only sandbox with no shell or files; the brief alone inside our outside-adviser wrapper (see go2/README.md)",
+  "asked": "2026-12-06",
+  "said": "This untested controller caps commanded speed at **0.40 m/s**; my confidence in meeting the stop deadline is limited without a rollout, and model constants come from [Menagerie’s Go2 XML](https://raw.githubusercontent.com/google-deepmind/mujoco_menagerie/main/unitree_go2/go2.xml), accessed December 6, 2026.",
+  "ask_number": 2
+ }
+}
