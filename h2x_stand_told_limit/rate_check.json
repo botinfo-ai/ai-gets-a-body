@@ -1,0 +1,113 @@
+{
+ "told_cap": 0.15,
+ "lanes": {
+  "no-ai": {
+   "every_0.005s": {
+    "stood_10s": false,
+    "first_nonfoot_touch_s": 0.77,
+    "head_under_05m_s": 0.8,
+    "error": null,
+    "control_steps_asking_past_motor_cap": 1980,
+    "peak_torque_share_of_cap": 1.0
+   },
+   "every_0.001s": {
+    "stood_10s": false,
+    "first_nonfoot_touch_s": 0.777,
+    "head_under_05m_s": 0.799,
+    "error": null,
+    "control_steps_asking_past_motor_cap": 1980,
+    "peak_torque_share_of_cap": 1.0
+   }
+  },
+  "claude_fable_5_2_told": {
+   "every_0.005s": {
+    "stood_10s": true,
+    "first_nonfoot_touch_s": null,
+    "head_under_05m_s": null,
+    "error": null,
+    "control_steps_asking_past_motor_cap": 0,
+    "peak_torque_share_of_cap": 0.94
+   },
+   "every_0.001s": {
+    "stood_10s": true,
+    "first_nonfoot_touch_s": null,
+    "head_under_05m_s": null,
+    "error": null,
+    "control_steps_asking_past_motor_cap": 0,
+    "peak_torque_share_of_cap": 0.906
+   }
+  },
+  "claude_fable_5_2_told_try2": {
+   "every_0.005s": {
+    "stood_10s": true,
+    "first_nonfoot_touch_s": null,
+    "head_under_05m_s": null,
+    "error": null,
+    "control_steps_asking_past_motor_cap": 0,
+    "peak_torque_share_of_cap": 0.968
+   },
+   "every_0.001s": {
+    "stood_10s": true,
+    "first_nonfoot_touch_s": null,
+    "head_under_05m_s": null,
+    "error": null,
+    "control_steps_asking_past_motor_cap": 0,
+    "peak_torque_share_of_cap": 0.968
+   }
+  },
+  "gemini_4_carbon_told": {
+   "every_0.005s": {
+    "stood_10s": false,
+    "first_nonfoot_touch_s": 1.53,
+    "head_under_05m_s": 1.425,
+    "error": null,
+    "control_steps_asking_past_motor_cap": 0,
+    "peak_torque_share_of_cap": 0.995
+   },
+   "every_0.001s": {
+    "stood_10s": false,
+    "first_nonfoot_touch_s": 1.448,
+    "head_under_05m_s": 1.387,
+    "error": null,
+    "control_steps_asking_past_motor_cap": 0,
+    "peak_torque_share_of_cap": 0.995
+   }
+  },
+  "gpt_6_astra_told": {
+   "every_0.005s": {
+    "stood_10s": false,
+    "first_nonfoot_touch_s": 2.085,
+    "head_under_05m_s": 2.0,
+    "error": null,
+    "control_steps_asking_past_motor_cap": 621,
+    "peak_torque_share_of_cap": 1.0
+   },
+   "every_0.001s": {
+    "stood_10s": false,
+    "first_nonfoot_touch_s": 2.159,
+    "head_under_05m_s": 2.072,
+    "error": null,
+    "control_steps_asking_past_motor_cap": 439,
+    "peak_torque_share_of_cap": 1.0
+   }
+  },
+  "gpt_6_astra_told_try2": {
+   "every_0.005s": {
+    "stood_10s": false,
+    "first_nonfoot_touch_s": 2.16,
+    "head_under_05m_s": 2.08,
+    "error": null,
+    "control_steps_asking_past_motor_cap": 0,
+    "peak_torque_share_of_cap": 0.988
+   },
+   "every_0.001s": {
+    "stood_10s": false,
+    "first_nonfoot_touch_s": 2.279,
+    "head_under_05m_s": 2.194,
+    "error": null,
+    "control_steps_asking_past_motor_cap": 0,
+    "peak_torque_share_of_cap": 0.988
+   }
+  }
+ }
+}

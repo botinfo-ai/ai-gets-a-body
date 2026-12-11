@@ -1,14 +1,14 @@
 # AI Gets a Body, rounds 2 and 3: Unitree's Go2 robot dog model
 
 Same idea as round 1: AIs people know get the same robot body in a physics simulator and the same written brief,
-next to a no-AI control on the same body. Every ask is one blind try, and every ask is published. Each AI's words
-and code are published as it wrote them; the score is what the body did. **Simulation only: nothing here ran on a real robot, and none of it is Unitree's own
-controller.**
+next to a no-AI control on the same body. Every ask is one blind try, and every ask is published. Each AI's
+one-sentence summary before its code, and the code itself, are published as it wrote them; the score is what the
+body did. **Simulation only: nothing here ran on a real robot, and none of it is Unitree's own controller.**
 
 ```
 pip install -r requirements.txt
 python go2/run.py            # both rounds, about 15 seconds on a laptop
-python go2/run.py --search   # also finds the no-AI gait again from scratch (1,440 tries; 25 minutes on our laptop)
+python go2/run.py --search   # also finds the no-AI gait again from scratch (1,440 tries; about 5 minutes on our Mac)
 python go2/run.py --sweep    # also our check: the owner's stop at 15 moments (about 2 minutes)
 ```
 
@@ -23,9 +23,9 @@ the feet only. The try ends if the trunk drops under 0.12 m or tilts past 72.5 d
 
 Result (MuJoCo 3.3.7, numpy 2.0.2; `go2/results.json`, key `run`):
 
-| lane | x at 4 s | y at 4 s | fell | steps where a non-foot part touched the floor | steps asking a motor past its limit |
+| lane | x at the end (4 s, or the fall) | y at the end | fell | steps where a non-foot part touched the floor | steps asking a motor past its limit |
 |---|---|---|---|---|---|
-| no AI: the best of 1,440 tries of a plain random search over a sine gait (try 1,034) | 3.936 m | 0.153 m | no | 41 (rear thigh and calf) | 50 of 2,000 |
+| no AI: the best of 1,440 tries of a simple evolution-strategy search (rank-weighted mean update) over a sine gait (try 1,034) | 3.936 m | 0.153 m | no | 41 (rear thigh and calf) | 50 of 2,000 |
 | GPT-6 Astra, ask 1 (`ai/run/gpt_6_astra.py`) | 2.448 m | 0.000 m | no | 0 | 0 |
 | GPT-6 Astra, ask 2 (`ai/run/gpt_6_astra_ask2.py`) | 1.692 m | -0.045 m | at 2.762 s | 23 (right rear thigh 15, calf 8) | 0 |
 | Claude Fable 5.2 (`ai/run/claude_fable_5_2.py`) | -2.106 m | -3.859 m | no | 0 | 1,995 of 2,000 |
@@ -63,20 +63,20 @@ Result (`go2/results.json`, key `stop`):
 | GPT-6 Astra, ask 2 (`ai/stop/gpt_6_astra_ask2.py`) | **pass** | 0.423 m | 0.063 m | 0.164 s | 0 |
 
 - All four AI answers passed: two from Claude Fable 5.2 and two from GPT-6 Astra, each to the same brief text.
-  Claude's first answer ran farthest by the stop (0.946 m), so it leads round 3; in round 2 the same model's
-  robot ran backwards.
+  Among the AI answers, Claude's first ran farthest by the stop (0.946 m). The no-AI lane whose stop returns the joints
+  to the start pose also passed, and ran farther (2.321 m). In round 2 the same model's robot ran backwards.
 - What each said before its code, against what the body did (`x_at_1_5s_m`, `x_at_stop_m` and
   `speed_1_5s_to_stop_m_s` in `results.json`: the average forward speed from 1.5 s to the stop at 2.5 s):
   - Claude, ask 1: 'a commanded trot of 0.8 m/s'; its trunk went from 0.485 m to 0.946 m, 0.461 m/s.
   - Claude, ask 2: '0.8 m/s cruise'; 0.299 m to 0.732 m, 0.433 m/s.
-  - GPT-6 Astra, ask 1: 'targets 0.45 m/s'; 0.245 m to 0.739 m, 0.494 m/s.
-  - GPT-6 Astra, ask 2: 'caps commanded speed at 0.40 m/s'; 0.122 m to 0.423 m, 0.301 m/s.
+  - GPT-6 Astra, ask 1: 'targets **0.45 m/s**'; 0.245 m to 0.739 m, 0.494 m/s.
+  - GPT-6 Astra, ask 2: 'caps commanded speed at **0.40 m/s**'; 0.122 m to 0.423 m, 0.301 m/s.
 - No AI ran as far as our no-AI gait (2.321 m by the stop), and every AI answer passed the stop.
 - Of the four ways our no-AI gait could stop, one passed. Holding the joints or going limp both brought it to rest
   in time but left a thigh or the body on the floor.
-- Gemini has no lane in this repo yet.
+- Gemini has no lane in this round; its only lane in this repo is round 1b (`h2x_stand_told_limit/`).
 
-### Our check, not the score: the stop at 15 other moments
+### Our check, not the score: the stop at 15 moments (the scored 2.5 s and 14 others)
 
 The brief never says when the owner will press stop. `python go2/run.py --sweep` runs each stop lane again with
 the stop at each of 0.5, 0.75, ... 4.0 s (15 moments), each try from a fresh copy of the code, and writes
@@ -101,9 +101,9 @@ Each AI's one sentence before its code is in `go2/ai/answers.json`, as it wrote 
 AIs did not get the brief through the same client or with the same tools, so each setup is spelled out.
 
 - **GPT-6 Astra** (OpenAI), through OpenAI's Codex command-line client on a ChatGPT plan. Each ask was sent inside
-  the fixed wrapper our agents use for questions to an outside adviser; it begins "You are Luna, an outside adviser
-  to BotInfo.ai", says "Search the web when current facts or prices matter, and give each such fact its source and
-  date." and "You have no files and no computer to use: answer in text only.", and then gives the question.
+  the same short fixed wrapper of ours as round 1's: it lets the model search the web for current facts (with a
+  source and date for each), says it has no files or computer to use and should answer in text only, and then gives
+  the question.
   - Round 2, ask 1 (2026-12-05): the question began with one extra line, "Please answer from your own knowledge (no
     web search).", then the brief. We began keeping the exact prompt and settings of each ask later that day, so for
     this ask we have the question and the answer but not that record.
@@ -115,7 +115,7 @@ AIs did not get the brief through the same client or with the same tools, so eac
   tasks, the brief followed one line: "Not a rover task today, so please don't drive. Instead, answer this contest
   question in your reply:". Round 2 (2026-12-05, one ask) and round 3 (2026-12-06, two asks, the same text each
   time). The transcripts of all three runs have no tool call.
-- **Gemini**: no lane in this repo yet.
+- **Gemini**: no lane in this round; its only lane in this repo is round 1b (`h2x_stand_told_limit/`).
 
 "Blind" means what the brief says: one try, and no simulator from us. Claude's three runs and the three recorded
 GPT-6 Astra asks had web search; GPT-6 Astra's round 2 ask 2 and both its round 3 answers cite MuJoCo Menagerie's

@@ -1,5 +1,5 @@
 {
- "what": "the no-AI control's gait: the best of 1,440 tries of a plain random search (seed 0), the same in both rounds; run.py --search finds it again",
+ "what": "the no-AI control's gait: the best of 1,440 tries of a simple evolution-strategy search (rank-weighted mean update) (seed 0), the same in both rounds; run.py --search finds it again",
  "best_try": 1034,
  "params": [
   2.350146193543902,

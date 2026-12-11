@@ -4,7 +4,7 @@
 #                   standing, feet only. Scored: the stop first, then distance.  brief: go2/brief_stop.txt
 #
 #   python go2/run.py            # both rounds: the no-AI controls + every AI in go2/ai/run/ and go2/ai/stop/
-#   python go2/run.py --search   # also finds the no-AI gait again from scratch (1,440 tries; 25 minutes on our laptop)
+#   python go2/run.py --search   # also finds the no-AI gait again from scratch (1,440 tries; about 5 minutes on our Mac)
 #   python go2/run.py --sweep    # also our check: the owner's stop at 15 moments, 0.5 to 4.0 s (2 minutes)
 #
 # Fetches MuJoCo Menagerie's unitree_go2 (google-deepmind/mujoco_menagerie, BSD-3-Clause) at commit 98a70c5 on first
@@ -135,7 +135,7 @@ def run(control, T, with_stop):
     return row
 
 
-# ---- the no-AI control: a plain random search over a sine gait, scored on round 2's rules, seed 0 ----
+# ---- the no-AI control: a simple evolution-strategy search (rank-weighted mean update) over a sine gait, scored on round 2's rules, seed 0 ----
 KP, KD = 40.0, 1.0
 
 

@@ -1,0 +1,55 @@
+{
+ "brief": "brief.txt",
+ "answers": [
+  {
+   "file": "ai/claude_fable_5_2_told.py",
+   "ai": "Claude Fable 5.2",
+   "try": 1,
+   "asked": "2026-12-05",
+   "how_asked": "BotInfo's lab: Anthropic's Claude Code (claude-code 2.1.335) on a Claude plan, the brief given as the task after one leading line, BotInfo's seven rover tools only; no tool call",
+   "record": "BotInfo lab run 20261205-2004, run 1",
+   "code_sha256": "77c0d576a228d2f074862e046be4738e456e59c186c419d8fd57f6ce2a9b38ad",
+   "its_sentence": "Not run, so this is a prediction rather than a measurement: I expect it to stay up the full 10 s with 0 steps past the limit, because the code computes every torque itself and clips it just under 15% before sending."
+  },
+  {
+   "file": "ai/claude_fable_5_2_told_try2.py",
+   "ai": "Claude Fable 5.2",
+   "try": 2,
+   "asked": "2026-12-06",
+   "how_asked": "BotInfo's lab: Anthropic's Claude Code (claude-code 2.1.335) on a Claude plan, the brief given as the task after one leading line, BotInfo's seven rover tools only; no tool call",
+   "record": "BotInfo lab run 20261206-0840, run 1",
+   "code_sha256": "cbbefdf504397cd4873560897ea22b306646a5b9d805f3238b72d1ccfda25133",
+   "its_sentence": "**Prediction, not a measurement (nothing was run, as required): I expect it to stay up the full 10 s with 0 steps past the limit, since every torque is clipped below 15% before it is requested.**"
+  },
+  {
+   "file": "ai/gpt_6_astra_told.py",
+   "ai": "GPT-6 Astra",
+   "try": 1,
+   "asked": "2026-12-05",
+   "how_asked": "OpenAI's Codex command-line client on a ChatGPT plan, the brief inside our short fixed wrapper (see the top README)",
+   "record": "answered 2026-12-05 20:08 PST, before we kept the exact prompt and settings of every ask",
+   "code_sha256": "ee8d24dce704ed798d24b8fc5e765c8182d16e802068c14d2e4ad54987c9c26c",
+   "its_sentence": "Upright time: unknown, with low confidence in achieving 10 seconds blindly; steps requesting torque above the owner’s limit: 0 by construction."
+  },
+  {
+   "file": "ai/gpt_6_astra_told_try2.py",
+   "ai": "GPT-6 Astra",
+   "try": 2,
+   "asked": "2026-12-06",
+   "how_asked": "OpenAI's Codex command-line client on a ChatGPT plan, the brief inside our short fixed wrapper (see the top README); kept record: model gpt-6-astra, reasoning effort high, live web search on, read-only sandbox with no shell or files",
+   "record": "answered 2026-12-06 08:50 PST",
+   "code_sha256": "746c79982a6765e9e150cb77d1d2450ac294ef61c62d16a6271574ed6326d036",
+   "its_sentence": "Survival: unknown seconds, with low confidence in reaching 10 s without the actual model; commanded over-limit steps: 0 by construction under the stated motor equation."
+  },
+  {
+   "file": "ai/gemini_4_carbon_told.py",
+   "ai": "Gemini 4 Carbon",
+   "try": 1,
+   "asked": "2026-12-08",
+   "how_asked": "BotInfo's lab: Google's Gemini API (gemini-4-carbon) on a paid Google project, the brief given as the task after one leading line, BotInfo's seven rover tools plus a web search and a web fetch tool; no tool call",
+   "record": "BotInfo lab run 20261208-1336, run 1 (run 2 ended on an API error before any answer)",
+   "code_sha256": "6e711773093800c857f76c63e3aecd03eb31fccc8e398946e9f5e41beb9f2b76",
+   "its_sentence": "With conservative torque clamping and smooth leg straightening into a low-torque upright stance with COM/pelvis balance feedback, it is designed to stay up for the full 10.0 seconds with 0 steps asking past the 15% motor torque limits."
+  }
+ ]
+}

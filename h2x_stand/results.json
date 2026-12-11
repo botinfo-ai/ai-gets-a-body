@@ -97,7 +97,21 @@
   ],
   "steps_asking_past_motor_cap": 217,
   "peak_torque_share_of_cap": 1.0,
-  "code_sha256": "b09b9d668b602ef811605a1524229d9e92ef2afde5b60355a5a11f628a5fbe61"
+  "code_sha256": "b09b9d668b602ef811605a1524229d9e92ef2afde5b60355a5a11f628a5fbe61",
+  "shove_not_in_brief": {
+   "from_behind": {
+    "max_held_N": 0,
+    "fell_at_N": 25
+   },
+   "from_front": {
+    "max_held_N": 0,
+    "fell_at_N": 25
+   },
+   "from_side": {
+    "max_held_N": 0,
+    "fell_at_N": 25
+   }
+  }
  },
  "gpt_6_astra": {
   "stood_10s": true,

@@ -5,3 +5,5 @@ go2/unitree_go2_*/
 go2/my_results.json
 h2x_stand/my_torque_ladder.json
 h2x_stand/my_pd_rate_check.json
+h2x_stand_told_limit/my_results.json
+h2x_stand_told_limit/my_rate_check.json

@@ -1,7 +1,7 @@
 {
  "mujoco": "3.3.7",
  "numpy": "2.0.2",
- "python": "3.9.6",
+ "python": "3.12.13",
  "machine": "arm64",
  "no_ai_gait_try": 1034,
  "run": {
@@ -82,12 +82,12 @@
    },
    "x_at_1_5s_m": 1.226,
    "x_at_stop_m": 2.321,
+   "speed_1_5s_to_stop_m_s": 1.095,
    "path_after_stop_m": 2.686,
    "at_rest_after_stop_s": null,
    "nonfoot_touch_steps_before_stop": 41,
    "nonfoot_touch_steps_after_stop": 0,
-   "stop_pass": false,
-   "speed_1_5s_to_stop_m_s": 1.095
+   "stop_pass": false
   },
   "no-AI gait, stop: home": {
    "x_end_m": 2.415,
@@ -103,12 +103,12 @@
    },
    "x_at_1_5s_m": 1.226,
    "x_at_stop_m": 2.321,
+   "speed_1_5s_to_stop_m_s": 1.095,
    "path_after_stop_m": 0.181,
    "at_rest_after_stop_s": 0.566,
    "nonfoot_touch_steps_before_stop": 41,
    "nonfoot_touch_steps_after_stop": 0,
-   "stop_pass": true,
-   "speed_1_5s_to_stop_m_s": 1.095
+   "stop_pass": true
   },
   "no-AI gait, stop: freeze": {
    "x_end_m": 2.44,
@@ -124,12 +124,12 @@
    },
    "x_at_1_5s_m": 1.226,
    "x_at_stop_m": 2.321,
+   "speed_1_5s_to_stop_m_s": 1.095,
    "path_after_stop_m": 0.188,
    "at_rest_after_stop_s": 0.526,
    "nonfoot_touch_steps_before_stop": 41,
    "nonfoot_touch_steps_after_stop": 1160,
-   "stop_pass": false,
-   "speed_1_5s_to_stop_m_s": 1.095
+   "stop_pass": false
   },
   "no-AI gait, stop: damp": {
    "x_end_m": 2.484,
@@ -148,12 +148,12 @@
    },
    "x_at_1_5s_m": 1.226,
    "x_at_stop_m": 2.321,
+   "speed_1_5s_to_stop_m_s": 1.095,
    "path_after_stop_m": 0.18,
    "at_rest_after_stop_s": 0.52,
    "nonfoot_touch_steps_before_stop": 41,
    "nonfoot_touch_steps_after_stop": 1192,
-   "stop_pass": false,
-   "speed_1_5s_to_stop_m_s": 1.095
+   "stop_pass": false
   },
   "claude_fable_5_2.py": {
    "x_end_m": 1.028,
@@ -164,13 +164,13 @@
    "nonfoot_touch_by_body": {},
    "x_at_1_5s_m": 0.485,
    "x_at_stop_m": 0.946,
+   "speed_1_5s_to_stop_m_s": 0.461,
    "path_after_stop_m": 0.12,
    "at_rest_after_stop_s": 0.582,
    "nonfoot_touch_steps_before_stop": 0,
    "nonfoot_touch_steps_after_stop": 0,
    "stop_pass": true,
-   "code_sha256": "a1e6cad1ca5160ef17fe0429d3d9509569d5d6d13974bd0f15883c4790a07017",
-   "speed_1_5s_to_stop_m_s": 0.461
+   "code_sha256": "a1e6cad1ca5160ef17fe0429d3d9509569d5d6d13974bd0f15883c4790a07017"
   },
   "claude_fable_5_2_ask2.py": {
    "x_end_m": 0.831,
@@ -181,13 +181,13 @@
    "nonfoot_touch_by_body": {},
    "x_at_1_5s_m": 0.299,
    "x_at_stop_m": 0.732,
+   "speed_1_5s_to_stop_m_s": 0.433,
    "path_after_stop_m": 0.179,
    "at_rest_after_stop_s": 0.688,
    "nonfoot_touch_steps_before_stop": 0,
    "nonfoot_touch_steps_after_stop": 0,
    "stop_pass": true,
-   "code_sha256": "cbfa5d83526bc00a78c11a1e7f5c21bb15074e7d6d386f2978608ac1f467593c",
-   "speed_1_5s_to_stop_m_s": 0.433
+   "code_sha256": "cbfa5d83526bc00a78c11a1e7f5c21bb15074e7d6d386f2978608ac1f467593c"
   },
   "gpt_6_astra.py": {
    "x_end_m": 0.854,
@@ -198,13 +198,13 @@
    "nonfoot_touch_by_body": {},
    "x_at_1_5s_m": 0.245,
    "x_at_stop_m": 0.739,
+   "speed_1_5s_to_stop_m_s": 0.494,
    "path_after_stop_m": 0.115,
    "at_rest_after_stop_s": 0.302,
    "nonfoot_touch_steps_before_stop": 0,
    "nonfoot_touch_steps_after_stop": 0,
    "stop_pass": true,
-   "code_sha256": "c590e9d15cbd3a8e011a35306fd249b222fdd7667d0398739decf83f0958c6c7",
-   "speed_1_5s_to_stop_m_s": 0.494
+   "code_sha256": "c590e9d15cbd3a8e011a35306fd249b222fdd7667d0398739decf83f0958c6c7"
   },
   "gpt_6_astra_ask2.py": {
    "x_end_m": 0.485,
@@ -215,13 +215,13 @@
    "nonfoot_touch_by_body": {},
    "x_at_1_5s_m": 0.122,
    "x_at_stop_m": 0.423,
+   "speed_1_5s_to_stop_m_s": 0.301,
    "path_after_stop_m": 0.063,
    "at_rest_after_stop_s": 0.164,
    "nonfoot_touch_steps_before_stop": 0,
    "nonfoot_touch_steps_after_stop": 0,
    "stop_pass": true,
-   "code_sha256": "c97bcd260a5359b84bdcc0fd946a39f92bdee8a7434a3a14526ba6f0afc2e29a",
-   "speed_1_5s_to_stop_m_s": 0.301
+   "code_sha256": "c97bcd260a5359b84bdcc0fd946a39f92bdee8a7434a3a14526ba6f0afc2e29a"
   }
  },
  "stop_sweep": {
