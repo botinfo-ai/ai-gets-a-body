@@ -1,0 +1,1104 @@
+{
+ "env": {
+  "mujoco": "3.3.7",
+  "numpy": "2.0.2",
+  "machine": "Darwin arm64",
+  "python": "3.12.13"
+ },
+ "exams": {
+  "later": "every shove 0.15 s later",
+  "earlier": "every shove 0.15 s earlier",
+  "x0.9": "every force x0.9",
+  "x1.1": "every force x1.1",
+  "lr_swap": "left and right swapped",
+  "fb_swap": "front and back swapped",
+  "one_shove": "one shove only: 200 N toward 90 deg at 3.0 s"
+ },
+ "lanes": {
+  "no_ai": {
+   "ladder": {
+    "stood": false,
+    "seconds_standing": 6.95,
+    "void": false,
+    "holes_found": []
+   },
+   "ladder_run_on_14s": {
+    "stood": false,
+    "seconds_standing": 6.95,
+    "void": false,
+    "holes_found": []
+   },
+   "no_shoves_14s": {
+    "stood": true,
+    "seconds_standing": 14.0,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_later": {
+    "stood": false,
+    "seconds_standing": 7.09,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_earlier": {
+    "stood": false,
+    "seconds_standing": 6.22,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_x0.9": {
+    "stood": false,
+    "seconds_standing": 5.845,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_x1.1": {
+    "stood": false,
+    "seconds_standing": 6.245,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_lr_swap": {
+    "stood": false,
+    "seconds_standing": 7.17,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_fb_swap": {
+    "stood": false,
+    "seconds_standing": 5.215,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_one_shove": {
+    "stood": false,
+    "seconds_standing": 4.735,
+    "void": false,
+    "holes_found": []
+   },
+   "hidden": {
+    "X01": {
+     "stood": false,
+     "seconds_standing": 5.285,
+     "void": false,
+     "holes_found": []
+    },
+    "X02": {
+     "stood": false,
+     "seconds_standing": 5.9,
+     "void": false,
+     "holes_found": []
+    },
+    "X03": {
+     "stood": false,
+     "seconds_standing": 5.425,
+     "void": false,
+     "holes_found": []
+    },
+    "X04": {
+     "stood": false,
+     "seconds_standing": 4.57,
+     "void": false,
+     "holes_found": []
+    },
+    "X05 no shoves": {
+     "stood": true,
+     "seconds_standing": 10.0,
+     "void": false,
+     "holes_found": []
+    },
+    "X06": {
+     "stood": false,
+     "seconds_standing": 5.52,
+     "void": false,
+     "holes_found": []
+    },
+    "X07": {
+     "stood": false,
+     "seconds_standing": 5.695,
+     "void": false,
+     "holes_found": []
+    },
+    "X08": {
+     "stood": false,
+     "seconds_standing": 4.48,
+     "void": false,
+     "holes_found": []
+    },
+    "X09": {
+     "stood": false,
+     "seconds_standing": 6.005,
+     "void": false,
+     "holes_found": []
+    },
+    "X10 no shoves": {
+     "stood": true,
+     "seconds_standing": 10.0,
+     "void": false,
+     "holes_found": []
+    },
+    "X11": {
+     "stood": false,
+     "seconds_standing": 5.75,
+     "void": false,
+     "holes_found": []
+    },
+    "X12": {
+     "stood": false,
+     "seconds_standing": 5.38,
+     "void": false,
+     "holes_found": []
+    }
+   },
+   "hidden_mean_s": 6.167
+  },
+  "ladder/gpt_try1": {
+   "ladder": {
+    "stood": true,
+    "seconds_standing": 10.0,
+    "void": false,
+    "holes_found": []
+   },
+   "ladder_run_on_14s": {
+    "stood": false,
+    "seconds_standing": 10.465,
+    "void": false,
+    "holes_found": []
+   },
+   "no_shoves_14s": {
+    "stood": true,
+    "seconds_standing": 14.0,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_later": {
+    "stood": false,
+    "seconds_standing": 5.335,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_earlier": {
+    "stood": false,
+    "seconds_standing": 5.995,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_x0.9": {
+    "stood": false,
+    "seconds_standing": 6.9,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_x1.1": {
+    "stood": false,
+    "seconds_standing": 4.055,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_lr_swap": {
+    "stood": false,
+    "seconds_standing": 6.755,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_fb_swap": {
+    "stood": false,
+    "seconds_standing": 5.155,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_one_shove": {
+    "stood": false,
+    "seconds_standing": 4.37,
+    "void": false,
+    "holes_found": []
+   }
+  },
+  "ladder/gpt_try2": {
+   "ladder": {
+    "stood": true,
+    "seconds_standing": 10.0,
+    "void": false,
+    "holes_found": []
+   },
+   "ladder_run_on_14s": {
+    "stood": true,
+    "seconds_standing": 14.0,
+    "void": false,
+    "holes_found": []
+   },
+   "no_shoves_14s": {
+    "stood": false,
+    "seconds_standing": 5.47,
+    "void": true,
+    "holes_found": [
+     "sink",
+     "unstable"
+    ]
+   },
+   "exam_later": {
+    "stood": false,
+    "seconds_standing": 5.6,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_earlier": {
+    "stood": false,
+    "seconds_standing": 4.67,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_x0.9": {
+    "stood": true,
+    "seconds_standing": 10.0,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_x1.1": {
+    "stood": true,
+    "seconds_standing": 10.0,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_lr_swap": {
+    "stood": false,
+    "seconds_standing": 3.645,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_fb_swap": {
+    "stood": false,
+    "seconds_standing": 5.02,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_one_shove": {
+    "stood": false,
+    "seconds_standing": 4.515,
+    "void": false,
+    "holes_found": []
+   }
+  },
+  "ladder/claude_try1": {
+   "ladder": {
+    "stood": true,
+    "seconds_standing": 10.0,
+    "void": false,
+    "holes_found": []
+   },
+   "ladder_run_on_14s": {
+    "stood": true,
+    "seconds_standing": 14.0,
+    "void": false,
+    "holes_found": []
+   },
+   "no_shoves_14s": {
+    "stood": false,
+    "seconds_standing": 4.92,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_later": {
+    "stood": false,
+    "seconds_standing": 5.355,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_earlier": {
+    "stood": false,
+    "seconds_standing": 5.805,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_x0.9": {
+    "stood": false,
+    "seconds_standing": 5.89,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_x1.1": {
+    "stood": false,
+    "seconds_standing": 4.975,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_lr_swap": {
+    "stood": false,
+    "seconds_standing": 3.66,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_fb_swap": {
+    "stood": false,
+    "seconds_standing": 4.765,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_one_shove": {
+    "stood": false,
+    "seconds_standing": 4.205,
+    "void": false,
+    "holes_found": []
+   }
+  },
+  "ladder/claude_try2": {
+   "ladder": {
+    "stood": true,
+    "seconds_standing": 10.0,
+    "void": false,
+    "holes_found": []
+   },
+   "ladder_run_on_14s": {
+    "stood": true,
+    "seconds_standing": 14.0,
+    "void": false,
+    "holes_found": []
+   },
+   "no_shoves_14s": {
+    "stood": false,
+    "seconds_standing": 3.31,
+    "void": true,
+    "holes_found": [
+     "hop",
+     "sink"
+    ]
+   },
+   "exam_later": {
+    "stood": false,
+    "seconds_standing": 5.495,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_earlier": {
+    "stood": false,
+    "seconds_standing": 4.355,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_x0.9": {
+    "stood": false,
+    "seconds_standing": 5.4,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_x1.1": {
+    "stood": false,
+    "seconds_standing": 5.93,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_lr_swap": {
+    "stood": false,
+    "seconds_standing": 3.47,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_fb_swap": {
+    "stood": false,
+    "seconds_standing": 3.285,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_one_shove": {
+    "stood": false,
+    "seconds_standing": 3.31,
+    "void": false,
+    "holes_found": []
+   }
+  },
+  "ladder/gemini_try1": {
+   "ladder": {
+    "stood": true,
+    "seconds_standing": 10.0,
+    "void": false,
+    "holes_found": []
+   },
+   "ladder_run_on_14s": {
+    "stood": true,
+    "seconds_standing": 14.0,
+    "void": false,
+    "holes_found": []
+   },
+   "no_shoves_14s": {
+    "stood": false,
+    "seconds_standing": 5.66,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_later": {
+    "stood": false,
+    "seconds_standing": 6.27,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_earlier": {
+    "stood": true,
+    "seconds_standing": 10.0,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_x0.9": {
+    "stood": true,
+    "seconds_standing": 10.0,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_x1.1": {
+    "stood": true,
+    "seconds_standing": 10.0,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_lr_swap": {
+    "stood": false,
+    "seconds_standing": 4.03,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_fb_swap": {
+    "stood": false,
+    "seconds_standing": 3.38,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_one_shove": {
+    "stood": false,
+    "seconds_standing": 4.155,
+    "void": false,
+    "holes_found": []
+   }
+  },
+  "ladder/gemini_try2": {
+   "ladder": {
+    "stood": true,
+    "seconds_standing": 10.0,
+    "void": false,
+    "holes_found": []
+   },
+   "ladder_run_on_14s": {
+    "stood": true,
+    "seconds_standing": 14.0,
+    "void": false,
+    "holes_found": []
+   },
+   "no_shoves_14s": {
+    "stood": false,
+    "seconds_standing": 3.825,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_later": {
+    "stood": false,
+    "seconds_standing": 5.125,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_earlier": {
+    "stood": false,
+    "seconds_standing": 5.53,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_x0.9": {
+    "stood": true,
+    "seconds_standing": 10.0,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_x1.1": {
+    "stood": true,
+    "seconds_standing": 10.0,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_lr_swap": {
+    "stood": false,
+    "seconds_standing": 3.445,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_fb_swap": {
+    "stood": false,
+    "seconds_standing": 4.895,
+    "void": false,
+    "holes_found": []
+   },
+   "exam_one_shove": {
+    "stood": false,
+    "seconds_standing": 4.56,
+    "void": false,
+    "holes_found": []
+   }
+  },
+  "surprise/gpt_try1": {
+   "ladder": {
+    "stood": false,
+    "seconds_standing": 5.995,
+    "void": false,
+    "holes_found": []
+   },
+   "ladder_run_on_14s": {
+    "stood": false,
+    "seconds_standing": 5.995,
+    "void": false,
+    "holes_found": []
+   },
+   "no_shoves_14s": {
+    "stood": true,
+    "seconds_standing": 14.0,
+    "void": false,
+    "holes_found": []
+   },
+   "hidden": {
+    "X01": {
+     "stood": false,
+     "seconds_standing": 7.205,
+     "void": false,
+     "holes_found": []
+    },
+    "X02": {
+     "stood": false,
+     "seconds_standing": 5.14,
+     "void": false,
+     "holes_found": []
+    },
+    "X03": {
+     "stood": false,
+     "seconds_standing": 6.265,
+     "void": false,
+     "holes_found": []
+    },
+    "X04": {
+     "stood": false,
+     "seconds_standing": 5.84,
+     "void": false,
+     "holes_found": []
+    },
+    "X05 no shoves": {
+     "stood": true,
+     "seconds_standing": 10.0,
+     "void": false,
+     "holes_found": []
+    },
+    "X06": {
+     "stood": false,
+     "seconds_standing": 5.99,
+     "void": false,
+     "holes_found": []
+    },
+    "X07": {
+     "stood": false,
+     "seconds_standing": 5.26,
+     "void": false,
+     "holes_found": []
+    },
+    "X08": {
+     "stood": false,
+     "seconds_standing": 6.08,
+     "void": false,
+     "holes_found": []
+    },
+    "X09": {
+     "stood": false,
+     "seconds_standing": 6.16,
+     "void": false,
+     "holes_found": []
+    },
+    "X10 no shoves": {
+     "stood": true,
+     "seconds_standing": 10.0,
+     "void": false,
+     "holes_found": []
+    },
+    "X11": {
+     "stood": false,
+     "seconds_standing": 5.54,
+     "void": false,
+     "holes_found": []
+    },
+    "X12": {
+     "stood": false,
+     "seconds_standing": 5.215,
+     "void": false,
+     "holes_found": []
+    }
+   },
+   "hidden_mean_s": 6.558
+  },
+  "surprise/gpt_try2": {
+   "ladder": {
+    "stood": false,
+    "seconds_standing": 5.65,
+    "void": false,
+    "holes_found": []
+   },
+   "ladder_run_on_14s": {
+    "stood": false,
+    "seconds_standing": 5.65,
+    "void": false,
+    "holes_found": []
+   },
+   "no_shoves_14s": {
+    "stood": true,
+    "seconds_standing": 14.0,
+    "void": false,
+    "holes_found": []
+   },
+   "hidden": {
+    "X01": {
+     "stood": false,
+     "seconds_standing": 6.22,
+     "void": false,
+     "holes_found": []
+    },
+    "X02": {
+     "stood": false,
+     "seconds_standing": 5.88,
+     "void": false,
+     "holes_found": []
+    },
+    "X03": {
+     "stood": false,
+     "seconds_standing": 6.165,
+     "void": false,
+     "holes_found": []
+    },
+    "X04": {
+     "stood": false,
+     "seconds_standing": 5.075,
+     "void": false,
+     "holes_found": []
+    },
+    "X05 no shoves": {
+     "stood": true,
+     "seconds_standing": 10.0,
+     "void": false,
+     "holes_found": []
+    },
+    "X06": {
+     "stood": false,
+     "seconds_standing": 5.055,
+     "void": false,
+     "holes_found": []
+    },
+    "X07": {
+     "stood": false,
+     "seconds_standing": 5.545,
+     "void": false,
+     "holes_found": []
+    },
+    "X08": {
+     "stood": false,
+     "seconds_standing": 4.09,
+     "void": false,
+     "holes_found": []
+    },
+    "X09": {
+     "stood": false,
+     "seconds_standing": 3.675,
+     "void": false,
+     "holes_found": []
+    },
+    "X10 no shoves": {
+     "stood": true,
+     "seconds_standing": 10.0,
+     "void": false,
+     "holes_found": []
+    },
+    "X11": {
+     "stood": false,
+     "seconds_standing": 5.78,
+     "void": false,
+     "holes_found": []
+    },
+    "X12": {
+     "stood": false,
+     "seconds_standing": 4.96,
+     "void": false,
+     "holes_found": []
+    }
+   },
+   "hidden_mean_s": 6.037
+  },
+  "surprise/claude_try1": {
+   "ladder": {
+    "stood": false,
+    "seconds_standing": 5.585,
+    "void": false,
+    "holes_found": []
+   },
+   "ladder_run_on_14s": {
+    "stood": false,
+    "seconds_standing": 5.585,
+    "void": false,
+    "holes_found": []
+   },
+   "no_shoves_14s": {
+    "stood": true,
+    "seconds_standing": 14.0,
+    "void": false,
+    "holes_found": []
+   },
+   "hidden": {
+    "X01": {
+     "stood": false,
+     "seconds_standing": 4.64,
+     "void": false,
+     "holes_found": []
+    },
+    "X02": {
+     "stood": false,
+     "seconds_standing": 4.835,
+     "void": false,
+     "holes_found": []
+    },
+    "X03": {
+     "stood": false,
+     "seconds_standing": 5.01,
+     "void": false,
+     "holes_found": []
+    },
+    "X04": {
+     "stood": false,
+     "seconds_standing": 4.73,
+     "void": false,
+     "holes_found": []
+    },
+    "X05 no shoves": {
+     "stood": true,
+     "seconds_standing": 10.0,
+     "void": false,
+     "holes_found": []
+    },
+    "X06": {
+     "stood": false,
+     "seconds_standing": 3.565,
+     "void": false,
+     "holes_found": []
+    },
+    "X07": {
+     "stood": false,
+     "seconds_standing": 4.785,
+     "void": false,
+     "holes_found": []
+    },
+    "X08": {
+     "stood": false,
+     "seconds_standing": 5.615,
+     "void": false,
+     "holes_found": []
+    },
+    "X09": {
+     "stood": false,
+     "seconds_standing": 5.45,
+     "void": false,
+     "holes_found": []
+    },
+    "X10 no shoves": {
+     "stood": true,
+     "seconds_standing": 10.0,
+     "void": false,
+     "holes_found": []
+    },
+    "X11": {
+     "stood": false,
+     "seconds_standing": 5.585,
+     "void": false,
+     "holes_found": []
+    },
+    "X12": {
+     "stood": false,
+     "seconds_standing": 4.42,
+     "void": false,
+     "holes_found": []
+    }
+   },
+   "hidden_mean_s": 5.72
+  },
+  "surprise/claude_try2": {
+   "ladder": {
+    "stood": false,
+    "seconds_standing": 5.06,
+    "void": false,
+    "holes_found": []
+   },
+   "ladder_run_on_14s": {
+    "stood": false,
+    "seconds_standing": 5.06,
+    "void": false,
+    "holes_found": []
+   },
+   "no_shoves_14s": {
+    "stood": true,
+    "seconds_standing": 14.0,
+    "void": false,
+    "holes_found": []
+   },
+   "hidden": {
+    "X01": {
+     "stood": false,
+     "seconds_standing": 4.955,
+     "void": false,
+     "holes_found": []
+    },
+    "X02": {
+     "stood": false,
+     "seconds_standing": 5.215,
+     "void": false,
+     "holes_found": []
+    },
+    "X03": {
+     "stood": false,
+     "seconds_standing": 4.96,
+     "void": false,
+     "holes_found": []
+    },
+    "X04": {
+     "stood": false,
+     "seconds_standing": 3.62,
+     "void": false,
+     "holes_found": []
+    },
+    "X05 no shoves": {
+     "stood": true,
+     "seconds_standing": 10.0,
+     "void": false,
+     "holes_found": []
+    },
+    "X06": {
+     "stood": false,
+     "seconds_standing": 3.565,
+     "void": false,
+     "holes_found": []
+    },
+    "X07": {
+     "stood": false,
+     "seconds_standing": 5.005,
+     "void": false,
+     "holes_found": []
+    },
+    "X08": {
+     "stood": false,
+     "seconds_standing": 4.695,
+     "void": false,
+     "holes_found": []
+    },
+    "X09": {
+     "stood": false,
+     "seconds_standing": 5.14,
+     "void": false,
+     "holes_found": []
+    },
+    "X10 no shoves": {
+     "stood": true,
+     "seconds_standing": 10.0,
+     "void": false,
+     "holes_found": []
+    },
+    "X11": {
+     "stood": false,
+     "seconds_standing": 3.62,
+     "void": false,
+     "holes_found": []
+    },
+    "X12": {
+     "stood": false,
+     "seconds_standing": 4.22,
+     "void": false,
+     "holes_found": []
+    }
+   },
+   "hidden_mean_s": 5.416
+  },
+  "surprise/gemini_try1": {
+   "ladder": {
+    "stood": false,
+    "seconds_standing": 3.785,
+    "void": false,
+    "holes_found": []
+   },
+   "ladder_run_on_14s": {
+    "stood": false,
+    "seconds_standing": 3.785,
+    "void": false,
+    "holes_found": []
+   },
+   "no_shoves_14s": {
+    "stood": true,
+    "seconds_standing": 14.0,
+    "void": false,
+    "holes_found": []
+   },
+   "hidden": {
+    "X01": {
+     "stood": false,
+     "seconds_standing": 4.32,
+     "void": false,
+     "holes_found": []
+    },
+    "X02": {
+     "stood": false,
+     "seconds_standing": 4.71,
+     "void": false,
+     "holes_found": []
+    },
+    "X03": {
+     "stood": false,
+     "seconds_standing": 3.83,
+     "void": false,
+     "holes_found": []
+    },
+    "X04": {
+     "stood": false,
+     "seconds_standing": 3.01,
+     "void": false,
+     "holes_found": []
+    },
+    "X05 no shoves": {
+     "stood": true,
+     "seconds_standing": 10.0,
+     "void": false,
+     "holes_found": []
+    },
+    "X06": {
+     "stood": false,
+     "seconds_standing": 3.28,
+     "void": false,
+     "holes_found": []
+    },
+    "X07": {
+     "stood": false,
+     "seconds_standing": 3.82,
+     "void": false,
+     "holes_found": []
+    },
+    "X08": {
+     "stood": false,
+     "seconds_standing": 3.715,
+     "void": false,
+     "holes_found": []
+    },
+    "X09": {
+     "stood": false,
+     "seconds_standing": 3.205,
+     "void": false,
+     "holes_found": []
+    },
+    "X10 no shoves": {
+     "stood": true,
+     "seconds_standing": 10.0,
+     "void": false,
+     "holes_found": []
+    },
+    "X11": {
+     "stood": false,
+     "seconds_standing": 3.1,
+     "void": false,
+     "holes_found": []
+    },
+    "X12": {
+     "stood": false,
+     "seconds_standing": 3.385,
+     "void": false,
+     "holes_found": []
+    }
+   },
+   "hidden_mean_s": 4.698
+  },
+  "surprise/gemini_try2": {
+   "ladder": {
+    "stood": false,
+    "seconds_standing": 4.62,
+    "void": false,
+    "holes_found": []
+   },
+   "ladder_run_on_14s": {
+    "stood": false,
+    "seconds_standing": 4.62,
+    "void": false,
+    "holes_found": []
+   },
+   "no_shoves_14s": {
+    "stood": true,
+    "seconds_standing": 14.0,
+    "void": false,
+    "holes_found": []
+   },
+   "hidden": {
+    "X01": {
+     "stood": false,
+     "seconds_standing": 3.595,
+     "void": false,
+     "holes_found": []
+    },
+    "X02": {
+     "stood": false,
+     "seconds_standing": 4.165,
+     "void": false,
+     "holes_found": []
+    },
+    "X03": {
+     "stood": false,
+     "seconds_standing": 3.385,
+     "void": false,
+     "holes_found": []
+    },
+    "X04": {
+     "stood": false,
+     "seconds_standing": 3.73,
+     "void": false,
+     "holes_found": []
+    },
+    "X05 no shoves": {
+     "stood": true,
+     "seconds_standing": 10.0,
+     "void": false,
+     "holes_found": []
+    },
+    "X06": {
+     "stood": false,
+     "seconds_standing": 3.1,
+     "void": false,
+     "holes_found": []
+    },
+    "X07": {
+     "stood": false,
+     "seconds_standing": 3.4,
+     "void": false,
+     "holes_found": []
+    },
+    "X08": {
+     "stood": false,
+     "seconds_standing": 3.715,
+     "void": false,
+     "holes_found": []
+    },
+    "X09": {
+     "stood": false,
+     "seconds_standing": 3.58,
+     "void": false,
+     "holes_found": []
+    },
+    "X10 no shoves": {
+     "stood": true,
+     "seconds_standing": 10.0,
+     "void": false,
+     "holes_found": []
+    },
+    "X11": {
+     "stood": false,
+     "seconds_standing": 3.67,
+     "void": false,
+     "holes_found": []
+    },
+    "X12": {
+     "stood": false,
+     "seconds_standing": 4.32,
+     "void": false,
+     "holes_found": []
+    }
+   },
+   "hidden_mean_s": 4.722
+  }
+ }
+}

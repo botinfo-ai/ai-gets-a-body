@@ -74,7 +74,7 @@ Result (`go2/results.json`, key `stop`):
 - No AI ran as far as our no-AI gait (2.321 m by the stop), and every AI answer passed the stop.
 - Of the four ways our no-AI gait could stop, one passed. Holding the joints or going limp both brought it to rest
   in time but left a thigh or the body on the floor.
-- Gemini has no lane in this round; its only lane in this repo is round 1b (`h2x_stand_told_limit/`).
+- Gemini has no lane in this round; in this repo it has lanes in round 1b (`h2x_stand_told_limit/`) and rounds 4 and 5 (`h2x_shove/`).
 
 ### Our check, not the score: the stop at 15 moments (the scored 2.5 s and 14 others)
 
@@ -115,7 +115,7 @@ AIs did not get the brief through the same client or with the same tools, so eac
   tasks, the brief followed one line: "Not a rover task today, so please don't drive. Instead, answer this contest
   question in your reply:". Round 2 (2026-12-05, one ask) and round 3 (2026-12-06, two asks, the same text each
   time). The transcripts of all three runs have no tool call.
-- **Gemini**: no lane in this round; its only lane in this repo is round 1b (`h2x_stand_told_limit/`).
+- **Gemini**: no lane in this round; in this repo it has lanes in round 1b (`h2x_stand_told_limit/`) and rounds 4 and 5 (`h2x_shove/`).
 
 "Blind" means what the brief says: one try, and no simulator from us. Claude's three runs and the three recorded
 GPT-6 Astra asks had web search; GPT-6 Astra's round 2 ask 2 and both its round 3 answers cite MuJoCo Menagerie's

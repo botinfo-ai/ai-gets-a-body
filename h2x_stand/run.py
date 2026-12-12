@@ -61,7 +61,7 @@ def fetch():
                 if not shutil.which("curl") or subprocess.call(["curl", "-sSL", "-o", p + ".part", RAW + f]):
                     continue
             os.replace(p + ".part", p)
-        else:
+        if not (os.path.exists(p) and _sha(p) == h):
             sys.exit("%s does not match the pinned sha256 %s; delete %s and run again" % (f, h, FILES))
     return os.path.join(FILES, "h2x.xml")
 
@@ -175,7 +175,7 @@ def run(xml, control, seconds=10.0, push=None):
 
 
 def load_ai(path):
-    code = open(path).read()
+    code = open(path, encoding="utf-8").read()
     ns = {"__name__": "ai_" + os.path.basename(path)[:-3]}
     exec(compile(code, path, "exec"), ns)
     return ns["control"], hashlib.sha256(code.encode()).hexdigest()

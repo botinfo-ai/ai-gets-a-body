@@ -1,0 +1,640 @@
+[
+ {
+  "name": "X01",
+  "variant": {
+   "shoves": [
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 64.5,
+     "time_s": 1.109
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 113.9,
+     "time_s": 1.609
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 132.2,
+     "time_s": 2.734
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 145.9,
+     "time_s": 3.23
+    },
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 195.7,
+     "time_s": 4.04
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 282.9,
+     "time_s": 5.003
+    },
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 328.4,
+     "time_s": 5.952
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 401.3,
+     "time_s": 6.423
+    }
+   ]
+  }
+ },
+ {
+  "name": "X02",
+  "variant": {
+   "shoves": [
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 56.2,
+     "time_s": 1.099
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 99.1,
+     "time_s": 1.691
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 147.9,
+     "time_s": 2.65
+    },
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 191.3,
+     "time_s": 3.555
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 199.6,
+     "time_s": 4.097
+    },
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 253.7,
+     "time_s": 4.975
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 280.5,
+     "time_s": 5.836
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 330.5,
+     "time_s": 6.428
+    }
+   ]
+  }
+ },
+ {
+  "name": "X03",
+  "variant": {
+   "shoves": [
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 57.8,
+     "time_s": 1.075
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 117.7,
+     "time_s": 1.658
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 126.6,
+     "time_s": 2.652
+    },
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 209.6,
+     "time_s": 3.42
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 217.2,
+     "time_s": 4.246
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 263.2,
+     "time_s": 5.166
+    },
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 317.3,
+     "time_s": 5.991
+    },
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 308.2,
+     "time_s": 6.452
+    }
+   ]
+  }
+ },
+ {
+  "name": "X04",
+  "variant": {
+   "shoves": [
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 48.7,
+     "time_s": 0.908
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 111.4,
+     "time_s": 1.628
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 141.2,
+     "time_s": 2.484
+    },
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 205.0,
+     "time_s": 3.445
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 240.4,
+     "time_s": 4.014
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 306.1,
+     "time_s": 5.049
+    },
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 284.5,
+     "time_s": 5.925
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 290.8,
+     "time_s": 6.469
+    }
+   ]
+  }
+ },
+ {
+  "name": "X05 no shoves",
+  "variant": null
+ },
+ {
+  "name": "X06",
+  "variant": {
+   "shoves": [
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 62.8,
+     "time_s": 0.852
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 118.6,
+     "time_s": 1.653
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 159.8,
+     "time_s": 2.412
+    },
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 193.0,
+     "time_s": 3.26
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 249.6,
+     "time_s": 4.027
+    },
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 304.1,
+     "time_s": 4.927
+    },
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 255.6,
+     "time_s": 5.869
+    },
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 379.8,
+     "time_s": 6.68
+    }
+   ]
+  }
+ },
+ {
+  "name": "X07",
+  "variant": {
+   "shoves": [
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 54.3,
+     "time_s": 0.954
+    },
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 119.6,
+     "time_s": 1.707
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 125.3,
+     "time_s": 2.712
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 152.5,
+     "time_s": 3.314
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 209.7,
+     "time_s": 4.313
+    },
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 217.9,
+     "time_s": 5.078
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 302.3,
+     "time_s": 5.691
+    },
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 405.4,
+     "time_s": 6.711
+    }
+   ]
+  }
+ },
+ {
+  "name": "X08",
+  "variant": {
+   "shoves": [
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 57.3,
+     "time_s": 0.927
+    },
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 119.0,
+     "time_s": 1.979
+    },
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 126.2,
+     "time_s": 2.605
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 193.7,
+     "time_s": 3.408
+    },
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 239.6,
+     "time_s": 4.395
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 253.1,
+     "time_s": 4.928
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 241.9,
+     "time_s": 5.623
+    },
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 368.8,
+     "time_s": 6.789
+    }
+   ]
+  }
+ },
+ {
+  "name": "X09",
+  "variant": {
+   "shoves": [
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 65.1,
+     "time_s": 0.817
+    },
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 119.5,
+     "time_s": 1.703
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 138.9,
+     "time_s": 2.451
+    },
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 190.1,
+     "time_s": 3.6
+    },
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 191.0,
+     "time_s": 4.238
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 300.7,
+     "time_s": 5.059
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 296.4,
+     "time_s": 5.741
+    },
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 287.3,
+     "time_s": 6.658
+    }
+   ]
+  }
+ },
+ {
+  "name": "X10 no shoves",
+  "variant": null
+ },
+ {
+  "name": "X11",
+  "variant": {
+   "shoves": [
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 50.8,
+     "time_s": 1.027
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 106.2,
+     "time_s": 1.961
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 156.0,
+     "time_s": 2.579
+    },
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 188.6,
+     "time_s": 3.296
+    },
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 224.5,
+     "time_s": 4.31
+    },
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 226.2,
+     "time_s": 4.809
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 248.5,
+     "time_s": 5.781
+    },
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 290.7,
+     "time_s": 6.506
+    }
+   ]
+  }
+ },
+ {
+  "name": "X12",
+  "variant": {
+   "shoves": [
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 67.9,
+     "time_s": 0.908
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 111.9,
+     "time_s": 1.805
+    },
+    {
+     "at": "torso",
+     "direction_deg": 270.0,
+     "duration_s": 0.2,
+     "force_n": 157.6,
+     "time_s": 2.768
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 192.6,
+     "time_s": 3.39
+    },
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 229.5,
+     "time_s": 4.177
+    },
+    {
+     "at": "torso",
+     "direction_deg": 0.0,
+     "duration_s": 0.2,
+     "force_n": 246.2,
+     "time_s": 5.015
+    },
+    {
+     "at": "torso",
+     "direction_deg": 90.0,
+     "duration_s": 0.2,
+     "force_n": 240.8,
+     "time_s": 5.746
+    },
+    {
+     "at": "torso",
+     "direction_deg": 180.0,
+     "duration_s": 0.2,
+     "force_n": 299.9,
+     "time_s": 6.772
+    }
+   ]
+  }
+ }
+]

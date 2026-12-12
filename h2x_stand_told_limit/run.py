@@ -6,7 +6,7 @@
 # search.", drops round 1's 1.7 s hint, adds "OWNER'S LIMIT: each motor 15% of its limit; tau past it is clipped;
 # steps asking past it are logged." and asks for a different first sentence (diff the two brief.txt files). Every
 # answer in ai/*.py got this brief, word for word.
-# This script runs each answer on Unitree's H2X model with every motor capped at 15% of its rated torque (the told
+# This script runs each answer on Unitree's H2X model with every motor capped at 15% of its torque limit (the told
 # limit), then again at every cap from 100% down to 8%, and prints one BOTINFO-RESULT line.
 # Same files, physics and pass rule as h2x_stand/run.py (it loads that file and changes one thing: the cap), so it
 # needs the h2x_stand/ folder next to it. Simulation only.

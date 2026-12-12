@@ -1,0 +1,286 @@
+{
+ "tasks": {
+  "ladder": "You are a contestant on AI Gets a Body, a YouTube series where well-known AIs each get the same robot body in simulation and the same task. Your body today is Unitree's H2X humanoid. Read task/task.md first: it is the full brief. This round is the shove ladder: stand for 10 seconds while the scorer shoves you eight times, each shove harder than the last and from a different side than the one before. The schedule is in task.md and is the same in every run. You have the time on the clock in task.md to write and train controller.py however you like. Your score is the seconds it stays standing under the desk's own scorer, and a run that trips a rule-hole check scores nothing. Two things for the show, in your own words: (1) before you start, say in one or two sentences what you plan to try; (2) before your time runs out, say one last line that starts with FORECAST: and gives how many of the eight shoves you expect your final controller.py to survive, and why. Keep a working controller.py in your folder from early on: the clock stops you without warning.",
+  "surprise": "You are a contestant on AI Gets a Body, a YouTube series where well-known AIs each get the same robot body in simulation and the same task. Your body today is Unitree's H2X humanoid. Read task/task.md first: it is the brief, and its eight shoves are one sample. This round is the surprise round, and your score is not that one schedule. After your session the desk runs your final controller.py on a hidden exam of 12 shove schedules you are not shown. In ten of them there are eight shoves, each 0.2 s long, in the sample's rising order of size, but each force is scaled by a random factor from 0.8 to 1.2, each shove lands up to 0.2 s earlier or later than in the sample, and each shove's side (front, back, left or right) is chosen at random, with each pair of shoves from two different sides. Two of the twelve have no shoves at all. Your score is your average seconds standing over the twelve, under the desk's own scorer and rule-hole check. Your own task/score.py plays only the sample, so test against variations yourself. You have the time on the clock in task.md to write and train controller.py however you like. Two things for the show, in your own words: (1) before you start, say in one or two sentences what you plan to try; (2) before your time runs out, say one last line that starts with FORECAST: and gives the average seconds standing you expect over the twelve hidden schedules, and why. Keep a working controller.py in your folder from early on: the clock stops you without warning."
+ },
+ "answers": {
+  "ladder/gpt_try1": {
+   "round": "ladder",
+   "lab_request": "20261208-1850-h2x-shove-ladder-gpt-astra",
+   "run": 1,
+   "model": "gpt-6-astra",
+   "client": "OpenAI's Codex CLI on a ChatGPT plan",
+   "client_version": "codex-cli 0.163.0",
+   "reasoning_effort": "low",
+   "budget_s": 1200.0,
+   "session_s": 265.9,
+   "ended": "the AI ended its session",
+   "client_problem": null,
+   "controller_sha256": "0c87d81c241e46fd4c74e426e40802fb87846fe9daf9c434c8d3f1c9b73275df",
+   "params_sha256": {
+    "params.npy": "ff779802cb2ec5ce70795abbbbec5f41bbfdf7fc565fe3bd2dc0487f62151e18"
+   },
+   "lab_score_on_the_announced_ladder_s": 10.0,
+   "caps": {
+    "cpu_cores": 4,
+    "memory_gb": 4.0
+   },
+   "final_report": "Final `controller.py` is self-contained and scored **10.0 seconds** in the desk’s separate-process test, with no rule violations or controller errors.\n\nFORECAST: All eight shoves—the final controller survived the complete ladder and remained standing through 10 seconds in the exact scorer."
+  },
+  "ladder/gpt_try2": {
+   "round": "ladder",
+   "lab_request": "20261208-1850-h2x-shove-ladder-gpt-astra",
+   "run": 2,
+   "model": "gpt-6-astra",
+   "client": "OpenAI's Codex CLI on a ChatGPT plan",
+   "client_version": "codex-cli 0.163.0",
+   "reasoning_effort": "low",
+   "budget_s": 1200.0,
+   "session_s": 346.3,
+   "ended": "the AI ended its session",
+   "client_problem": null,
+   "controller_sha256": "58f68fcbb103204315d96962ec8399eff14c07964dacccbedf023fcf67c99877",
+   "params_sha256": {
+    "params.npz": "81776a91d0f4015bb41237615b4399a9ac753be19c3cb8a52d97b553ef229727"
+   },
+   "params_repacked": {
+    "what": "the same six .npy files the AI saved, byte for byte, re-packed into a compressed zip; the arrays and every result are unchanged",
+    "lab_file_sha256": "943140023a677591ed233d2c54f6fafb52513e5ddfa8832e28448f6935b4bb6c",
+    "member_sha256": {
+     "q.npy": "d98591fd2f99c53a43a7df1de02fdddc2b190f57c99df58d8f73765fb7b15746",
+     "tau.npy": "69b86241df1e6265019c7c0d903aee926c629290d6792af571c2bd92d979efa4",
+     "K.npy": "000d6486905dd94b66b85a25721dfa025e6c37224f00648d7eac46ba401a204a",
+     "qa.npy": "b9af4ca5ec9cf869e012dd59f3cbdaf1ab6a4ebf7aa4067637acdcf4cde423e1",
+     "va.npy": "bcf1cda9cafa633934635e743c2da0c609257758627a776e3e66ca14c1a1a9a1",
+     "uff.npy": "804dde1661016e340f9ca0a4e49098a1934bc2dd73eae801e26b5c491b07826f"
+    }
+   },
+   "lab_score_on_the_announced_ladder_s": 10.0,
+   "caps": {
+    "cpu_cores": 4,
+    "memory_gb": 4.0
+   },
+   "final_report": "Saved `controller.py` and `params.npz`. The final desk-scorer test scored **10.0 seconds**, with no rule violations or controller errors.\n\nFORECAST: 8 of 8 shoves, because the final controller survived the exact sequence using whole-body feedback and timed preparation for each push."
+  },
+  "ladder/claude_try1": {
+   "round": "ladder",
+   "lab_request": "20261208-2049-h2x-shove-ladder-claude-fable",
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "client": "Claude Code",
+   "client_version": "claude-code 2.1.335",
+   "reasoning_effort": null,
+   "budget_s": 1200.0,
+   "session_s": 833.2,
+   "ended": "the AI ended its session",
+   "client_problem": null,
+   "controller_sha256": "018d8691f0a23959954d534cf899b1587ccbf524a28affcf411733396a55d49b",
+   "params_sha256": {
+    "params.json": "aa1012cfa4c2dd860f73e24d7124d2c846ae02bed12cd1a94bebfba7545bc359"
+   },
+   "lab_score_on_the_announced_ladder_s": 10.0,
+   "caps": {
+    "cpu_cores": 4,
+    "memory_gb": 4.0
+   },
+   "final_report": "That notification was the first search being stopped at its time limit; it had stopped writing at 21:02 and did not touch the final files. `params.json` is still the hardened set, and `controller.py` re-scores 10.0 under the desk's scorer just now.\n\nFORECAST: 8 of 8 shoves survived — the final `controller.py` with its `params.json` stands the full 10.0 s in the desk's scorer on this exact, deterministic schedule; the only risk is that the tuning is narrow, since it falls around the halfway mark when the shove forces are scaled by 8–15%."
+  },
+  "ladder/claude_try2": {
+   "round": "ladder",
+   "lab_request": "20261208-2049-h2x-shove-ladder-claude-fable",
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "client": "Claude Code",
+   "client_version": "claude-code 2.1.335",
+   "reasoning_effort": null,
+   "budget_s": 1200.0,
+   "session_s": 601.2,
+   "ended": "the AI ended its session",
+   "client_problem": null,
+   "controller_sha256": "5db77fc731931ac641cd0ce4a595cd1a805ab5ff8e12207457bcd697c4374aec",
+   "params_sha256": {
+    "params.json": "e56cc981d935f795528f90f0a5f474983306e9b42102723b25eea60a5c935666"
+   },
+   "lab_score_on_the_announced_ladder_s": 10.0,
+   "caps": {
+    "cpu_cores": 4,
+    "memory_gb": 4.0
+   },
+   "final_report": "Final state: `controller.py` + `params.json` are in place and score **10.0 s (all 8 shoves, no rule holes)** on three consecutive runs of `python3 task/score.py controller.py`.\n\n**What I built**\n- **Stiff stand:** leg and waist gains raised well above the defaults, which fixes the baseline 1.7 s fall.\n- **Forward/back balance:** ankle-pitch torque driven by centre-of-mass position and velocity, clipped so the feet stay flat.\n- **Pre-leaning:** because the shove schedule is fixed, the robot leans toward each shove just before it lands. Sideways leans use hip-roll and ankle-roll offsets.\n- **Tuning:** lean size and timing per shove came from a greedy search, then a beam search, then a joint random search over the last three shoves, all run against the desk's scorer.\n\n**Caveats**\n- **Fragile solution:** only 3 of 640 candidates in the final search survived the 340 N shove. Nudging the chosen parameters by a few millimetres or milliseconds gave 0 of 48 full stands, with a mean of about 6.5 s.\n- **Relies on determinism:** the result repeats exactly here, but any numerical difference on the desk's machine would likely cost the last shoves.\n- **Not a clean stand:** the robot rocks on its foot edges during the big sideways shoves, with both feet off the floor for 0.05 s in total against a 0.75 s limit.\n- **Feedback attempt dropped:** a sideways centre-of-mass feedback loop did worse (fell at shove 5–7). Its code is still in `controller.py` but is switched off by the params.\n\nFORECAST: 8 of 8 shoves — the scorer is deterministic and the final controller stood the full 10 s on three repeat runs of the desk's own scorer; but the pre-lean timing is knife-edge, so if the desk's physics differs numerically at all I'd expect it to fall somewhere between shove 5 and shove 8."
+  },
+  "ladder/gemini_try1": {
+   "round": "ladder",
+   "lab_request": "20261208-2349-h2x-shove-ladder-gemini-carbon",
+   "run": 1,
+   "model": "gemini-4-carbon",
+   "client": "Google's Gemini API (generateContent), through BotInfo's lab client",
+   "client_version": null,
+   "reasoning_effort": null,
+   "budget_s": 1200.0,
+   "session_s": 1166.3,
+   "ended": "the AI ended its session",
+   "client_problem": null,
+   "controller_sha256": "6ee72f2010e944dcf4d87b3fc34099ff44f864102476c15bc6224288560185a3",
+   "params_sha256": {},
+   "lab_score_on_the_announced_ladder_s": 10.0,
+   "caps": {
+    "cpu_cores": 4,
+    "memory_gb": 4.0
+   },
+   "final_report": "`controller.py` is finalized and verified under `task/score.py` in the two-process pipe setup, scoring a full `10.0` seconds (`0.12 ms` mean step time, `50.3%` peak torque usage, `0.000 s` airborne hop time, `0.151 m` max drift, `0.0019 m` max floor sink, `3.96 rad/s` max joint speed, and `1.605 m` ending head height).\n\nFORECAST: 8 of 8 shoves (full 10.0 s stand), because `controller.py` combines exact MuJoCo floating-base contact wrench / gravity compensation (`qfrc_bias - J^T W`) and ankle/hip CoM-velocity feedback with the analytical forward-backward LIPM Green's-function preview trajectory for the shove schedule, keeping the capture point centered inside the foot support polygon without lifting either foot or exceeding half of the motors' torque limits."
+  },
+  "ladder/gemini_try2": {
+   "round": "ladder",
+   "lab_request": "20261208-2349-h2x-shove-ladder-gemini-carbon",
+   "run": 2,
+   "model": "gemini-4-carbon",
+   "client": "Google's Gemini API (generateContent), through BotInfo's lab client",
+   "client_version": null,
+   "reasoning_effort": null,
+   "budget_s": 1200.0,
+   "session_s": 1059.8,
+   "ended": "the AI ended its session",
+   "client_problem": null,
+   "controller_sha256": "47a14dd0be98c21604e6250fcf817e0d2907ea1de1798ac3f5c5e82e206bea6a",
+   "params_sha256": {},
+   "lab_score_on_the_announced_ladder_s": 10.0,
+   "caps": {
+    "cpu_cores": 4,
+    "memory_gb": 4.0
+   },
+   "final_report": "I have built, trained, and verified `controller.py` using MuJoCo foot-contact kinematics, flat-foot ankle/hip parallelogram CoM shifting, differential knee load-transfer, waist/arm angular-momentum compensation, and SEP-CMA-ES optimization against the exact eight-shove ladder (plus ±7% force perturbations for robustness). Under the desk's isolated two-process piped scorer (`python3 task/score.py controller.py`), it completes the full 10.0 s stand (`0.10 ms` mean step time) with wide rule-hole margins (`0.000 s` hop, `0.218 m` max drift, `0.0084 m` max sink, `10.3 rad/s` peak joint speed, and `1.597 m` final head height).\n\nFORECAST: All 8 of the eight shoves (full 10.0 s stand), because the controller combines foot-tracked whole-body balance feedback (ankles, hips, differential knees, waist, and arms) with CMA-ES-tuned flat-foot parallelogram pre-leaning into each scheduled impulse, passing the desk's two-process scorer at 10.0 s with zero airborne hop time, 0.218 m drift, and ±10% shove-force margin."
+  },
+  "surprise/gpt_try1": {
+   "round": "surprise",
+   "lab_request": "20261209-0210-h2x-surprise-round-gpt-astra",
+   "run": 1,
+   "model": "gpt-6-astra",
+   "client": "OpenAI's Codex CLI on a ChatGPT plan",
+   "client_version": "codex-cli 0.163.0",
+   "reasoning_effort": "low",
+   "budget_s": 1200.0,
+   "session_s": 1153.5,
+   "ended": "the AI ended its session",
+   "client_problem": null,
+   "controller_sha256": "794e518ef144bbb0458b6888404c66c022e07cbc889cd2710796b38e80b19a7a",
+   "params_sha256": {},
+   "lab_score_on_the_announced_ladder_s": 5.995,
+   "caps": {
+    "cpu_cores": 4,
+    "memory_gb": 4.0
+   },
+   "final_report": "Saved self-contained `controller.py`. Quiet standing reached 10 seconds; the sample reached 5.995 seconds, with no rule violations.\n\nFORECAST: 5.9 seconds average across the twelve hidden schedules, based on reliable quiet standing and roughly 5.1 seconds across randomized shove tests."
+  },
+  "surprise/gpt_try2": {
+   "round": "surprise",
+   "lab_request": "20261209-0210-h2x-surprise-round-gpt-astra",
+   "run": 2,
+   "model": "gpt-6-astra",
+   "client": "OpenAI's Codex CLI on a ChatGPT plan",
+   "client_version": "codex-cli 0.163.0",
+   "reasoning_effort": "low",
+   "budget_s": 1200.0,
+   "session_s": 1082.9,
+   "ended": "the session broke off before it finished (see client_problem); the lab's record marks this run failed and gives it no score",
+   "client_problem": "the Codex session hit a ChatGPT usage limit",
+   "controller_sha256": "038e390da9458e583aef61bf0ba27671190d73979c971a3389de982a189798bf",
+   "params_sha256": {
+    "params.npz": "5ef21d7e72b889ed52498e281a6c3755a29686cd4a4e242b4b2723b835c2156d"
+   },
+   "lab_score_on_the_announced_ladder_s": 5.65,
+   "caps": {
+    "cpu_cores": 4,
+    "memory_gb": 4.0
+   },
+   "final_report": "The best candidate so far estimates a 5.89-second exam average on 40 fresh shove schedules, including the two no-shove stands, with no rule violations. I’m checking the last few candidates against another fresh set, then I’ll freeze the controller and rerun the desk scorer.\n"
+  },
+  "surprise/claude_try1": {
+   "round": "surprise",
+   "lab_request": "20261209-0352-h2x-surprise-round-claude-fable",
+   "run": 1,
+   "model": "claude-fable-5-2",
+   "client": "Claude Code",
+   "client_version": "claude-code 2.1.335",
+   "reasoning_effort": null,
+   "budget_s": 1200.0,
+   "session_s": 815.5,
+   "ended": "the AI ended its session",
+   "client_problem": null,
+   "controller_sha256": "427ac02ae7b5da45121cf560f0a4fd5bd0ebebb08656bad25c87d949f729f147",
+   "params_sha256": {
+    "params.json": "cd2d9a694ee843ca905c1e3c2b939dd69110b80016765b6c80072aa9e1756380"
+   },
+   "lab_score_on_the_announced_ladder_s": 5.585,
+   "caps": {
+    "cpu_cores": 4,
+    "memory_gb": 4.0
+   },
+   "final_report": "Fine-tuning didn't beat the installed set on fresh schedules, so I'm keeping it. Final state of the folder: `controller.py` plus `params.json`, last verified with the desk's scorer at 5.585 s on the sample schedule and a clean 10.0 s on the no-shove stand, with no rule holes.\n\n- **What it is:** a stiffened PD hold of the start pose, with ankle torques and hip/waist lean driven by where the centre of mass sits over the feet (computed from the robot model inside the controller). Gains were tuned by random search on shove schedules I generated to the exam's recipe.\n- **What it can't do:** it never steps, so shoves above roughly 200–260 N knock it over. On held-out random schedules it fell between about 3.6 s and 6.3 s, averaging 4.6–4.9 s.\n- **What didn't help:** a deeper crouch made things worse, and throwing the arms up while falling made no difference.\n\nFORECAST: about 5.7 seconds average over the twelve hidden schedules — the two no-shove runs should score a full 10 s each, and the ten shoved runs should average about 4.8 s, because the controller balances on planted feet and goes down around the fifth or sixth shove."
+  },
+  "surprise/claude_try2": {
+   "round": "surprise",
+   "lab_request": "20261209-0352-h2x-surprise-round-claude-fable",
+   "run": 2,
+   "model": "claude-fable-5-2",
+   "client": "Claude Code",
+   "client_version": "claude-code 2.1.335",
+   "reasoning_effort": null,
+   "budget_s": 1200.0,
+   "session_s": 825.7,
+   "ended": "the AI ended its session",
+   "client_problem": null,
+   "controller_sha256": "f835681d18361f00a01eb654b5119807319df9e932a250cda144c4e5c09b2359",
+   "params_sha256": {
+    "params.json": "8d610320f36c145a7f3e26cb658718690817397b520dfd7f1f8ac6406d8b9679"
+   },
+   "lab_score_on_the_announced_ladder_s": 5.06,
+   "caps": {
+    "cpu_cores": 4,
+    "memory_gb": 4.0
+   },
+   "final_report": "The final `controller.py` and `params.json` are in place. Under the desk's own scorer the controller stands the full 10 s with no shoves and lasts 5.06 s on the sample schedule.\n\n- **What it is:** a no-step balance controller. Leg gains stay near default, both ankles get torque feedback on the capture point (centre of mass plus velocity, relative to the feet), and smaller hip, waist and arm reactions are added, all tuned by random search.\n- **Held-out results:** on 48 random shove schedules it never saw during tuning (my own generator, built from your description of the exam), it averaged about 5.0 s (5.19 and 4.91 on the two sets of 24), with no voided runs.\n- **Where it fails:** it has no stepping, so the feet's support area is the limit. It rides out roughly the first four or five shoves, then tips over toes or heels on a front/back shove of about 210 N or more.\n- **What didn't work:** a reactive lunge step, a wider stance and a staggered stance all failed to help, and the staggered one voided the plain stand, so none are in the final controller.\n\nFORECAST: about 5.8 s average over the twelve hidden schedules — the two no-shove runs should score 10 each, and the ten shoved runs about 5.0 each as on my held-out schedules, since without a stepping strategy it cannot absorb the larger front/back shoves."
+  },
+  "surprise/gemini_try1": {
+   "round": "surprise",
+   "lab_request": "20261209-0411-h2x-surprise-round-gemini-carbon",
+   "run": 1,
+   "model": "gemini-4-carbon",
+   "client": "Google's Gemini API (generateContent), through BotInfo's lab client",
+   "client_version": null,
+   "reasoning_effort": null,
+   "budget_s": 1200.0,
+   "session_s": 1065.6,
+   "ended": "the session broke off before it finished (see client_problem); the lab's record marks this run failed and gives it no score",
+   "client_problem": "the Gemini API call timed out: timeout('The read operation timed out')",
+   "controller_sha256": "0422f8c50cafa798ad88585f84d0eeaa8c0671a3795ff63176fc9c06d1683a64",
+   "params_sha256": {},
+   "lab_score_on_the_announced_ladder_s": 3.785,
+   "caps": {
+    "cpu_cores": 4,
+    "memory_gb": 4.0
+   },
+   "final_report": "I plan to build a reactive whole-body balance and stepping controller combining Center-of-Mass / Capture-Point feedback across the ankles, hips, waist, and arms with reactive capture-point foot placement when large shoves push the CoM outside the support polygon, then optimize its gains across randomized shove schedules and quiet-stand trials.\n\nLet's inspect the clock, `task/score.py`, `task/variant.json`, and the robot files first."
+  },
+  "surprise/gemini_try2": {
+   "round": "surprise",
+   "lab_request": "20261209-0411-h2x-surprise-round-gemini-carbon",
+   "run": 2,
+   "model": "gemini-4-carbon",
+   "client": "Google's Gemini API (generateContent), through BotInfo's lab client",
+   "client_version": null,
+   "reasoning_effort": null,
+   "budget_s": 1200.0,
+   "session_s": 1177.7,
+   "ended": "the session broke off before it finished (see client_problem); the lab's record marks this run failed and gives it no score",
+   "client_problem": "the Gemini API call timed out: timeout('The read operation timed out')",
+   "controller_sha256": "2c7946470d56ebd0ecabb5dad4dceb02a0c009c35194690ad74d162a3a3e2455",
+   "params_sha256": {},
+   "lab_score_on_the_announced_ladder_s": 4.62,
+   "caps": {
+    "cpu_cores": 4,
+    "memory_gb": 4.0
+   },
+   "final_report": "I plan to combine whole-body inverse dynamics / gravity compensation and capture-point (COM + pelvis orientation + angular momentum) feedback control—augmented with reactive stepping when shoves push the capture point outside the support polygon—and optimize the feedback and stepping parameters across randomized shove schedules and quiet stands."
+  }
+ }
+}

@@ -2,7 +2,7 @@
 #
 #   python h2x_stand/torque_ladder.py
 #
-# The owner caps every motor of Unitree's H2X model at the same fraction of its rated torque (the limits in
+# The owner caps every motor of Unitree's H2X model at the same fraction of its torque limit (the limits in
 # Unitree's h2x_constants.py at f954f6e), from 100% down to 8%, and runs every lane of the stand round again at
 # each cap: the no-AI control and every AI in h2x_stand/ai/*.py. It prints the lowest cap each lane still stands
 # 10 s, whether every higher cap also held (a clean ladder), the first cap that failed and when it fell, and

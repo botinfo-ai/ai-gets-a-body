@@ -1,12 +1,13 @@
-# AI Gets a Body, round 1, our check (not the score): does the result depend on how often the motor law runs?
+# AI Gets a Body, round 1, our check (not the score): does the result depend on the 0.005 s step?
 #
 #   python h2x_stand/pd_rate_check.py      # under a minute on a laptop
 #
-# The brief gives the step (0.005 s) and says control() is called each step, so run.py works out each motor's torque,
-# tau = kp*(q_des - q) - kd*dq + tau_ff, once per 0.005 s. This check runs every lane of the round twice:
+# The brief gives the step (0.005 s) and says control() is called each step, so run.py steps the physics and works out each
+# motor's torque, tau = kp*(q_des - q) - kd*dq + tau_ff, once per 0.005 s. This check runs every lane of the round twice:
 #   every 0.005 s: the same as run.py (it must reproduce run.py's numbers);
 #   every 0.001 s: physics at 0.001 s; control() is still called every 0.005 s and its q_des, kp, kd and tau_ff are
 #                  held in between, but the torque is worked out from fresh q and dq every 0.001 s.
+# It changes the physics step and the motor law together, so it cannot say which of the two a result depends on.
 # Same files, limits and pass rule as run.py (it imports run.py). Our rows are in pd_rate_check.json; yours are
 # written to my_pd_rate_check.json and the BOTINFO-RESULT line says whether they match. Simulation only.
 import json, os, platform, sys
@@ -22,7 +23,8 @@ CONTROL_DT = 0.005
 
 
 def run_rate(xml, control, sub, seconds=10.0):
-    """One lane with the motor law worked out `sub` times per control step (sub=1 is run.py's own loop)."""
+    """One lane with the physics stepped and the motor law worked out `sub` times per control step (sub=1 is run.py's
+    own loop)."""
     M, perm, eff, kp0, kd0, home = R.build(xml)
     M.opt.timestep = CONTROL_DT / sub
     d = mujoco.MjData(M)
@@ -103,7 +105,7 @@ if __name__ == "__main__":
                     ta is None or abs(ta - tb) <= 0.05)
         verdict = "published MATCH" if same else "published DIFFERENT"
     stood = lambda label: ", ".join(n for n in out if out[n][label]["stood_10s"]) or "none"
-    print("BOTINFO-RESULT ai-gets-a-body/h2x_stand/pd_rate_check | stood 10 s, motor law every 0.005 s: %s | "
-          "every 0.001 s: %s | %s | mujoco %s numpy %s | %s %s py%s"
+    print("BOTINFO-RESULT ai-gets-a-body/h2x_stand/pd_rate_check | stood 10 s, physics and motor law every 0.005 s: %s | "
+          "both every 0.001 s: %s | %s | mujoco %s numpy %s | %s %s py%s"
           % (stood("every_0.005s"), stood("every_0.001s"), verdict, mujoco.__version__, np.__version__,
              platform.system(), platform.machine(), platform.python_version()))

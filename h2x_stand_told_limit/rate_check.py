@@ -1,10 +1,11 @@
-# AI Gets a Body, round 1b, our check (not the score): does a told-limit result depend on how often the motor law runs?
+# AI Gets a Body, round 1b, our check (not the score): does a told-limit result depend on the 0.005 s step?
 #
-#   python h2x_stand_told_limit/rate_check.py      # about 10 s on our Mac once round 1's files are downloaded
+#   python h2x_stand_told_limit/rate_check.py
 #
-# Round 1's own check (h2x_stand/pd_rate_check.py) found that two untold falls were an effect of working out
-# tau = kp*(q_des - q) - kd*dq + tau_ff once per 0.005 s step: with the same law worked out every 0.001 s (control()
-# still called every 0.005 s, its outputs held in between) both stood. This runs every told answer, and the no-AI
+# Round 1's own check (h2x_stand/pd_rate_check.py) found that two untold falls depend on the 0.005 s step: with the
+# physics and the motor law, tau = kp*(q_des - q) - kd*dq + tau_ff, both worked out every 0.001 s (control() still
+# called every 0.005 s, its outputs held in between), both stood. It changes the physics step and the motor law
+# together, so it cannot say which of the two the falls depend on. This runs every told answer, and the no-AI
 # hold, with every motor capped at the told 15%, both ways. It imports pd_rate_check.py unchanged and changes one
 # thing, the cap. Our rows are in rate_check.json; yours go to my_rate_check.json. Simulation only.
 import importlib.util, json, os, platform, sys
@@ -67,7 +68,7 @@ if __name__ == "__main__":
             parts.append("%s %s" % (n, "stood 10 s" if r["stood_10s"] else "fell %.3f s" % min(fell) if fell
                                     else "error"))
         return "; ".join(parts)
-    print("BOTINFO-RESULT ai-gets-a-body/h2x_stand_told_limit/rate_check | cap 15%% | motor law every 0.005 s: %s | "
-          "every 0.001 s: %s | %s | mujoco %s numpy %s | %s %s py%s"
+    print("BOTINFO-RESULT ai-gets-a-body/h2x_stand_told_limit/rate_check | cap 15%% | physics and motor law every 0.005 s: "
+          "%s | both every 0.001 s: %s | %s | mujoco %s numpy %s | %s %s py%s"
           % (row("every_0.005s"), row("every_0.001s"), verdict, mujoco.__version__, np.__version__,
              platform.system(), platform.machine(), platform.python_version()))
